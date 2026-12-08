@@ -1,16 +1,17 @@
 {
   "name": "sap_to_snowflake dbt",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
-  "postCreateCommand": "pip install --upgrade pip && pip install -r requirements.txt && (dbt deps || true)",
+  "postCreateCommand": "pip install --default-timeout=100 --retries 10 -r requirements.txt && (dbt deps || true)",
   "containerEnv": {
     "DBT_PROFILES_DIR": "${containerWorkspaceFolder}"
+  },
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:${containerEnv:HOME}/.local/bin"
   },
   "customizations": {
     "vscode": {
       "extensions": [
-        "ms-python.python",
-        "innoverio.vscode-dbt-power-user",
-        "redhat.vscode-yaml"
+        "ms-python.python"
       ]
     }
   }
