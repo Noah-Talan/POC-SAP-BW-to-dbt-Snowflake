@@ -3,11 +3,12 @@ sap_to_snowflake:
   outputs:
     dev:
       type: snowflake
+      authenticator: username_password_mfa
       account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
       user: "{{ env_var('SNOWFLAKE_USER') }}"
       password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
-      role: "{{ env_var('SNOWFLAKE_ROLE', 'TRANSFORMER') }}"
-      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'TRANSFORM_WH') }}"
-      database: "{{ env_var('SNOWFLAKE_DATABASE', 'ANALYTICS') }}"
-      schema: "{{ env_var('SNOWFLAKE_SCHEMA', 'dbt_dev') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'OWNER_TALAN_ODS') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'XS_WH') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'TALAN_ODS') }}"
+      schema: "{{ env_var('SNOWFLAKE_SCHEMA', 'SAP_BW_SNOWFLAKE') }}"
       threads: 4
