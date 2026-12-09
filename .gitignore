@@ -2,4 +2,7 @@
 target/
 dbt_packages/
 logs/
-.user.yml.devcontainer/setup.log
+.user.yml
+.devcontainer/setup.log
+*.p8
+*.pub
