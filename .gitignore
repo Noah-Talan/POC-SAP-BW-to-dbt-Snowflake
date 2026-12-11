@@ -6,3 +6,4 @@ logs/
 .devcontainer/setup.log
 *.p8
 *.pub
+dbt_internal_packages/

@@ -3,12 +3,12 @@ sap_to_snowflake:
   outputs:
     dev:
       type: snowflake
-      authenticator: username_password_mfa
-      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
-      user: "{{ env_var('SNOWFLAKE_USER') }}"
-      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
-      role: "{{ env_var('SNOWFLAKE_ROLE', 'OWNER_TALAN_ODS') }}"
-      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'XS_WH') }}"
-      database: "{{ env_var('SNOWFLAKE_DATABASE', 'TALAN_ODS') }}"
-      schema: "{{ env_var('SNOWFLAKE_SCHEMA', 'SAP_BW_SNOWFLAKE') }}"
+      account: AJIVFFI-TALAN-PARTNER
+      user: SVC_SAP_BW_MIGRATION
+      private_key_path: rsa_key.p8
+      private_key_passphrase: RWFfzvbvrJoEZg8nLTQ9eK5GC8RVbEjxMz
+      role: SAP_BW_MIGRATION_RW
+      warehouse: SAP_BW_MIGRATION_WH
+      database: SAP_BW_MIGRATION_DB
+      schema: YOUR_SCHEMA
       threads: 4
