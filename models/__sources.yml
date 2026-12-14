@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: sap_bw
+    description: Raw SAP BW data landed in Snowflake
+    database: SAP_BW_MIGRATION_DB
+    schema: SAP_BW_SOURCE
+    tables:
+      - name: ZMATERIAL
+        description: SAP BW material data
