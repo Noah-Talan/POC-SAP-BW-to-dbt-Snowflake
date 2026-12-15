@@ -1,6 +1,2 @@
-
--- Use the `ref` function to select from other models
-
 select *
-from {{ ref('my_first_dbt_model') }}
-where id = 1
+from {{ source('sap_bw', 'Z2LIS_11_VAITM_FILE') }}

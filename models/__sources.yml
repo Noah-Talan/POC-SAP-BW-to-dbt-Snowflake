@@ -8,3 +8,5 @@ sources:
     tables:
       - name: ZMATERIAL
         description: SAP BW material data
+      - name: Z2LIS_11_VAITM_FILE
+        description: SAP BW sales order item data
