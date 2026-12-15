@@ -10,5 +10,5 @@ sap_to_snowflake:
       role: SAP_BW_MIGRATION_RW
       warehouse: SAP_BW_MIGRATION_WH
       database: SAP_BW_MIGRATION_DB
-      schema: YOUR_SCHEMA
+      schema: SAP_BW_TARGET
       threads: 4
