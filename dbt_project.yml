@@ -58,3 +58,19 @@ vars:
   len_mat_grp: 10
   len_stat_ges: 10
   net_wght_scale: 3
+  # START routine:  DELETE SOURCE_PACKAGE WHERE BUKRS = '9999'
+  excluded_company_codes: ['9999']
+  # Rule 7 constant. The period logic in slv_vaitm_rules assumes K4 (= calendar year, period = month)
+  fiscal_year_variant: 'K4'
+  # Column names of the EXISTING table SAP_BW_MIGRATION_DB.GOLD.ZMATERIAL  -> adjust if they differ
+  zmaterial_key_col: 'ZMATERIAL'
+  zmaterial_type_col: 'ZMAT_TYPE'
+
+
+seeds:
+ sap_bw_migration:
+    +schema: SILVER
+    ref_comp_code:
+      +column_types:
+        comp_code: varchar(4)
+        chrt_accts: varchar(4)
