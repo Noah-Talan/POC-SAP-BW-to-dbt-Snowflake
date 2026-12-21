@@ -49,7 +49,7 @@ vars:
   # Snowflake location of the flat-file load (table 0MATERIAL)
   raw_database: "{{ target.database }}"
   raw_schema: RAW
-  raw_table: "0MATERIAL"
+  raw_table: "ZMATERIAL"
   # Flat-file conventions (SAP BW export, German locale)
   sap_date_format: "DD.MM.YYYY"
   # Target field lengths from the ZMATERIAL ADSO definition
@@ -69,7 +69,7 @@ vars:
 
 seeds:
  sap_bw_migration:
-    +schema: SILVER
+    +schema: bronze
     ref_comp_code:
       +column_types:
         comp_code: varchar(4)

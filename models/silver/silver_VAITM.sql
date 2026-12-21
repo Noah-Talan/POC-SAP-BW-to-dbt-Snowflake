@@ -59,9 +59,7 @@ rules as (
         p.kwmeng::number(15,3)                                        as zordqty,          -- rule 24
         p.anzaupo::number(17,3)                                       as uomz1d,           -- rule 20
         (not p.erdat_initial and p.erdat_date is null)                as is_rejected,
-        p.src_file_name,
-        p.src_file_row,
-        p.load_ts
+
     from prep p
     left join comp c
            on c.comp_code = p.bukrs
