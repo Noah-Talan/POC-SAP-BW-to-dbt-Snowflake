@@ -68,7 +68,7 @@ vars:
 
 
 seeds:
- sap_bw_migration:
+ sap_to_snowflake:
     +schema: bronze
     ref_comp_code:
       +column_types:
